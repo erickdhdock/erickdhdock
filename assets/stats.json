@@ -5,19 +5,19 @@
   "public_only": false,
   "totals": {
     "commits_all_time": 7062,
-    "commits_last_year": 5962,
+    "commits_last_year": 5953,
     "repos": 109,
     "repos_private": 86
   },
   "calendar": {
     "total": 6369,
-    "active_days": 207,
+    "active_days": 201,
     "peak": 902
   },
   "months": [
     {
       "month": "2025-11",
-      "count": 168
+      "count": 0
     },
     {
       "month": "2025-12",
@@ -73,8 +73,8 @@
     "current_streak_start": null,
     "longest_streak": 54,
     "longest_streak_start": "2026-06-29",
-    "active_days": 207,
-    "total_days": 371,
+    "active_days": 201,
+    "total_days": 365,
     "peak": 902,
     "peak_date": "2026-11-13",
     "avg_per_active_day": 31,
@@ -85,27 +85,27 @@
       },
       {
         "day": "Mon",
-        "count": 630
+        "count": 614
       },
       {
         "day": "Tue",
-        "count": 859
+        "count": 854
       },
       {
         "day": "Wed",
-        "count": 1012
+        "count": 984
       },
       {
         "day": "Thu",
-        "count": 1202
+        "count": 1153
       },
       {
         "day": "Fri",
-        "count": 1430
+        "count": 1361
       },
       {
         "day": "Sat",
-        "count": 793
+        "count": 792
       }
     ]
   },
@@ -124,9 +124,9 @@
       "repos": 39,
       "private": 37,
       "all_time": 4064,
-      "window": 3753,
+      "window": 3744,
       "hours": 6096,
-      "hours_last_year": 5630
+      "hours_last_year": 5616
     },
     {
       "login": "VNE-MedTech",
