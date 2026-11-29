@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-29",
   "login": "erickdhdock",
   "name": "Eric Changbean Kang",
   "public_only": false,
@@ -10,7 +10,7 @@
     "repos_private": 86
   },
   "calendar": {
-    "total": 6369,
+    "total": 6201,
     "active_days": 201,
     "peak": 902
   },
@@ -74,7 +74,7 @@
     "longest_streak": 54,
     "longest_streak_start": "2026-06-29",
     "active_days": 201,
-    "total_days": 365,
+    "total_days": 366,
     "peak": 902,
     "peak_date": "2026-11-13",
     "avg_per_active_day": 31,
