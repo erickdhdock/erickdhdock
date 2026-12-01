@@ -3,7 +3,7 @@
 <desc>7,062 commits authored all-time, 5,953 in the last 12 months, across 109 repositories (86 private) in 6 accounts. Top language Python at 49.5 percent.</desc>
 <rect width="880" height="684" rx="8" fill="#ffffff"/>
 <text x="28" y="40" font-size="17" font-weight="600" fill="#0b0b0b">Commit analytics</text>
-<text x="852" y="40" font-size="11.5" text-anchor="end" fill="#898781">updated 2026-11-29</text>
+<text x="852" y="40" font-size="11.5" text-anchor="end" fill="#898781">updated 2026-12-01</text>
 <line x1="28" y1="58" x2="852" y2="58" stroke="#e1e0d9"/>
 <text x="28" y="108" font-size="31" font-weight="650" fill="#0b0b0b">7,062</text>
 <text x="28" y="128" font-size="11" fill="#898781">commits authored</text>
@@ -87,45 +87,45 @@
 <text x="852" y="390" font-size="11.5" text-anchor="end" fill="#52514e" font-weight="600" style="font-variant-numeric:tabular-nums">3.5%</text>
 <line x1="28" y1="418" x2="852" y2="418" stroke="#e1e0d9"/>
 <text x="28" y="448" font-size="13" font-weight="600" fill="#52514e">Contribution rhythm</text>
-<text x="28" y="466" font-size="11" fill="#898781">contributions per month · Dec 2025 to Nov 2026 · private included</text>
+<text x="28" y="466" font-size="11" fill="#898781">contributions per month · Jan 2026 to Dec 2026 · private included</text>
 <text x="512" y="448" font-size="13" font-weight="600" fill="#52514e">Activity shape</text>
 <text x="512" y="466" font-size="11" fill="#898781">all-time totals, log scale</text>
-<rect x="28" y="566.0" width="28" height="2.0" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;2.0" dur="0.8s" begin="0.00s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
-<text x="42" y="561.0" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">60</text>
-<text x="42" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Dec</text>
-<rect x="65" y="562.4" width="28" height="5.6" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;5.6" dur="0.8s" begin="0.05s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
-<text x="79" y="557.4" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">184</text>
-<text x="79" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Jan</text>
-<rect x="102" y="566.0" width="28" height="2.0" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;2.0" dur="0.8s" begin="0.10s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
-<text x="116" y="561.0" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">62</text>
-<text x="116" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Feb</text>
-<rect x="139" y="565.8" width="28" height="2.2" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;2.2" dur="0.8s" begin="0.15s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
-<text x="153" y="560.8" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">71</text>
-<text x="153" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Mar</text>
-<rect x="176" y="566.0" width="28" height="2.0" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;2.0" dur="0.8s" begin="0.20s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
-<text x="190" y="561.0" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">50</text>
-<text x="190" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Apr</text>
-<rect x="213" y="562.3" width="28" height="5.7" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;5.7" dur="0.8s" begin="0.25s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
-<text x="227" y="557.3" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">185</text>
-<text x="227" y="582" font-size="9.5" text-anchor="middle" fill="#898781">May</text>
-<rect x="250" y="560.9" width="28" height="7.1" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;7.1" dur="0.8s" begin="0.30s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
-<text x="264" y="555.9" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">232</text>
-<text x="264" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Jun</text>
-<rect x="287" y="548.2" width="28" height="19.8" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;19.8" dur="0.8s" begin="0.35s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
-<text x="301" y="543.2" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">646</text>
-<text x="301" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Jul</text>
-<rect x="324" y="546.0" width="28" height="22.0" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;22.0" dur="0.8s" begin="0.40s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
-<text x="338" y="541.0" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">717</text>
-<text x="338" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Aug</text>
-<rect x="361" y="550.2" width="28" height="17.8" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;17.8" dur="0.8s" begin="0.45s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
-<text x="375" y="545.2" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">580</text>
-<text x="375" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Sep</text>
-<rect x="398" y="543.2" width="28" height="24.8" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;24.8" dur="0.8s" begin="0.50s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
-<text x="412" y="538.2" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">808</text>
-<text x="412" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Oct</text>
-<rect x="435" y="488.0" width="28" height="80.0" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;80.0" dur="0.8s" begin="0.55s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
-<text x="449" y="483.0" font-size="9.5" text-anchor="middle" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">2,606</text>
-<text x="449" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Nov</text>
+<rect x="28" y="562.4" width="28" height="5.6" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;5.6" dur="0.8s" begin="0.00s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
+<text x="42" y="557.4" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">184</text>
+<text x="42" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Jan</text>
+<rect x="65" y="566.0" width="28" height="2.0" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;2.0" dur="0.8s" begin="0.05s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
+<text x="79" y="561.0" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">62</text>
+<text x="79" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Feb</text>
+<rect x="102" y="565.8" width="28" height="2.2" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;2.2" dur="0.8s" begin="0.10s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
+<text x="116" y="560.8" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">71</text>
+<text x="116" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Mar</text>
+<rect x="139" y="566.0" width="28" height="2.0" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;2.0" dur="0.8s" begin="0.15s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
+<text x="153" y="561.0" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">50</text>
+<text x="153" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Apr</text>
+<rect x="176" y="562.3" width="28" height="5.7" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;5.7" dur="0.8s" begin="0.20s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
+<text x="190" y="557.3" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">185</text>
+<text x="190" y="582" font-size="9.5" text-anchor="middle" fill="#898781">May</text>
+<rect x="213" y="560.9" width="28" height="7.1" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;7.1" dur="0.8s" begin="0.25s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
+<text x="227" y="555.9" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">232</text>
+<text x="227" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Jun</text>
+<rect x="250" y="548.2" width="28" height="19.8" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;19.8" dur="0.8s" begin="0.30s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
+<text x="264" y="543.2" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">646</text>
+<text x="264" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Jul</text>
+<rect x="287" y="546.0" width="28" height="22.0" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;22.0" dur="0.8s" begin="0.35s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
+<text x="301" y="541.0" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">717</text>
+<text x="301" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Aug</text>
+<rect x="324" y="550.2" width="28" height="17.8" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;17.8" dur="0.8s" begin="0.40s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
+<text x="338" y="545.2" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">580</text>
+<text x="338" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Sep</text>
+<rect x="361" y="543.2" width="28" height="24.8" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;24.8" dur="0.8s" begin="0.45s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
+<text x="375" y="538.2" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">808</text>
+<text x="375" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Oct</text>
+<rect x="398" y="488.0" width="28" height="80.0" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;80.0" dur="0.8s" begin="0.50s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
+<text x="412" y="483.0" font-size="9.5" text-anchor="middle" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">2,606</text>
+<text x="412" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Nov</text>
+<rect x="435" y="566.0" width="28" height="2.0" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;2.0" dur="0.8s" begin="0.55s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
+<text x="449" y="561.0" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">0</text>
+<text x="449" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Dec</text>
 <line x1="28" y1="568" x2="463" y2="568" stroke="#e1e0d9"/>
 <polygon points="682.0,505.8 699.3,518.4 692.7,538.7 671.3,538.7 664.7,518.4" fill="none" stroke="#e1e0d9" stroke-dasharray="2 3"/>
 <polygon points="682.0,488.9 715.4,513.2 702.6,552.4 661.4,552.4 648.6,513.2" fill="none" stroke="#e1e0d9" stroke-dasharray="2 3"/>
