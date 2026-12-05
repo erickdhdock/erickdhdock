@@ -16,10 +16,6 @@
   },
   "months": [
     {
-      "month": "2025-11",
-      "count": 0
-    },
-    {
       "month": "2025-12",
       "count": 60
     },
@@ -78,7 +74,7 @@
     "longest_streak": 54,
     "longest_streak_start": "2026-06-29",
     "active_days": 201,
-    "total_days": 371,
+    "total_days": 365,
     "peak": 902,
     "peak_date": "2026-11-13",
     "avg_per_active_day": 31,
