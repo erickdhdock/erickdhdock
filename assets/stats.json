@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "login": "erickdhdock",
   "name": "Eric Changbean Kang",
   "public_only": false,
   "totals": {
     "commits_all_time": 7062,
-    "commits_last_year": 5950,
+    "commits_last_year": 5948,
     "repos": 109,
     "repos_private": 86
   },
@@ -74,7 +74,7 @@
     "longest_streak": 54,
     "longest_streak_start": "2026-06-29",
     "active_days": 202,
-    "total_days": 369,
+    "total_days": 370,
     "peak": 902,
     "peak_date": "2026-11-13",
     "avg_per_active_day": 31,
@@ -124,9 +124,9 @@
       "repos": 39,
       "private": 37,
       "all_time": 4064,
-      "window": 3741,
+      "window": 3739,
       "hours": 6096,
-      "hours_last_year": 5612
+      "hours_last_year": 5608
     },
     {
       "login": "VNE-MedTech",
