@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-19",
   "login": "erickdhdock",
   "name": "Eric Changbean Kang",
   "public_only": false,
   "totals": {
     "commits_all_time": 7062,
-    "commits_last_year": 5941,
+    "commits_last_year": 5932,
     "repos": 109,
     "repos_private": 86
   },
   "calendar": {
     "total": 6202,
-    "active_days": 202,
+    "active_days": 198,
     "peak": 902
   },
   "months": [
     {
       "month": "2025-12",
-      "count": 60
+      "count": 32
     },
     {
       "month": "2026-01",
@@ -73,8 +73,8 @@
     "current_streak_start": null,
     "longest_streak": 54,
     "longest_streak_start": "2026-06-29",
-    "active_days": 202,
-    "total_days": 371,
+    "active_days": 198,
+    "total_days": 365,
     "peak": 902,
     "peak_date": "2026-11-13",
     "avg_per_active_day": 31,
@@ -89,19 +89,19 @@
       },
       {
         "day": "Tue",
-        "count": 855
+        "count": 850
       },
       {
         "day": "Wed",
-        "count": 984
+        "count": 981
       },
       {
         "day": "Thu",
-        "count": 1153
+        "count": 1146
       },
       {
         "day": "Fri",
-        "count": 1361
+        "count": 1348
       },
       {
         "day": "Sat",
@@ -124,9 +124,9 @@
       "repos": 39,
       "private": 37,
       "all_time": 4064,
-      "window": 3732,
+      "window": 3723,
       "hours": 6096,
-      "hours_last_year": 5598
+      "hours_last_year": 5584
     },
     {
       "login": "VNE-MedTech",
