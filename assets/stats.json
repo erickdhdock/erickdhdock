@@ -4,14 +4,14 @@
   "name": "Eric Changbean Kang",
   "public_only": false,
   "totals": {
-    "commits_all_time": 7062,
-    "commits_last_year": 5932,
+    "commits_all_time": 9529,
+    "commits_last_year": 8399,
     "repos": 109,
     "repos_private": 86
   },
   "calendar": {
-    "total": 6174,
-    "active_days": 198,
+    "total": 8120,
+    "active_days": 205,
     "peak": 902
   },
   "months": [
@@ -61,47 +61,47 @@
     },
     {
       "month": "2026-11",
-      "count": 2606
+      "count": 3936
     },
     {
       "month": "2026-12",
-      "count": 1
+      "count": 617
     }
   ],
   "rhythm": {
-    "current_streak": 0,
-    "current_streak_start": null,
+    "current_streak": 2,
+    "current_streak_start": "2026-12-21",
     "longest_streak": 54,
     "longest_streak_start": "2026-06-29",
-    "active_days": 198,
-    "total_days": 367,
+    "active_days": 205,
+    "total_days": 368,
     "peak": 902,
     "peak_date": "2026-11-13",
-    "avg_per_active_day": 31,
+    "avg_per_active_day": 40,
     "weekdays": [
       {
         "day": "Sun",
-        "count": 443
+        "count": 612
       },
       {
         "day": "Mon",
-        "count": 614
+        "count": 841
       },
       {
         "day": "Tue",
-        "count": 850
+        "count": 1237
       },
       {
         "day": "Wed",
-        "count": 981
+        "count": 1697
       },
       {
         "day": "Thu",
-        "count": 1146
+        "count": 1388
       },
       {
         "day": "Fri",
-        "count": 1348
+        "count": 1553
       },
       {
         "day": "Sat",
@@ -114,7 +114,7 @@
     "merged": 361,
     "issues": 15,
     "reviews": 0,
-    "commits": 7062,
+    "commits": 9529,
     "repos": 109
   },
   "owners": [
@@ -123,10 +123,10 @@
       "name": "Ladiate",
       "repos": 39,
       "private": 37,
-      "all_time": 4064,
-      "window": 3723,
-      "hours": 6096,
-      "hours_last_year": 5584
+      "all_time": 6531,
+      "window": 6190,
+      "hours": 9796,
+      "hours_last_year": 9285
     },
     {
       "login": "VNE-MedTech",
@@ -182,33 +182,33 @@
   "languages": [
     {
       "name": "Python",
-      "commits": 3288,
-      "pct": 49.5
+      "commits": 4241,
+      "pct": 47.0
     },
     {
       "name": "JavaScript",
-      "commits": 2136,
-      "pct": 32.1
+      "commits": 3568,
+      "pct": 39.5
     },
     {
       "name": "TypeScript",
       "commits": 602,
-      "pct": 9.1
+      "pct": 6.7
     },
     {
       "name": "Java",
       "commits": 291,
-      "pct": 4.4
+      "pct": 3.2
     },
     {
       "name": "CSS",
       "commits": 100,
-      "pct": 1.5
+      "pct": 1.1
     },
     {
       "name": "Other",
       "commits": 231,
-      "pct": 3.5
+      "pct": 2.6
     }
   ],
   "public_repos_by_commits": [
