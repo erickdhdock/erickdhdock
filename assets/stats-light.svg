@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="684" viewBox="0 0 880 684" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
 <title>Commit analytics for Eric Changbean Kang</title>
-<desc>9,584 commits authored all-time, 8,454 in the last 12 months, across 116 repositories (93 private) in 6 accounts. Top language Python at 47.1 percent.</desc>
+<desc>9,848 commits authored all-time, 8,718 in the last 12 months, across 116 repositories (93 private) in 6 accounts. Top language Python at 46.5 percent.</desc>
 <rect width="880" height="684" rx="8" fill="#ffffff"/>
 <text x="28" y="40" font-size="17" font-weight="600" fill="#0b0b0b">Commit analytics</text>
-<text x="852" y="40" font-size="11.5" text-anchor="end" fill="#898781">updated 2026-12-23</text>
+<text x="852" y="40" font-size="11.5" text-anchor="end" fill="#898781">updated 2026-12-24</text>
 <line x1="28" y1="58" x2="852" y2="58" stroke="#e1e0d9"/>
-<text x="28" y="108" font-size="31" font-weight="650" fill="#0b0b0b">9,584</text>
+<text x="28" y="108" font-size="31" font-weight="650" fill="#0b0b0b">9,848</text>
 <text x="28" y="128" font-size="11" fill="#898781">commits authored</text>
-<text x="193" y="108" font-size="31" font-weight="650" fill="#0b0b0b">8,454</text>
+<text x="193" y="108" font-size="31" font-weight="650" fill="#0b0b0b">8,718</text>
 <text x="193" y="128" font-size="11" fill="#898781">in the last 12 months</text>
-<text x="358" y="108" font-size="31" font-weight="650" fill="#0b0b0b">447</text>
+<text x="358" y="108" font-size="31" font-weight="650" fill="#0b0b0b">454</text>
 <text x="358" y="128" font-size="11" fill="#898781">pull requests opened</text>
 <text x="522" y="108" font-size="31" font-weight="650" fill="#0b0b0b">116</text>
 <text x="522" y="128" font-size="11" fill="#898781">repositories</text>
@@ -24,26 +24,26 @@
 <text x="28" y="240" font-size="12" fill="#52514e">Ladiate</text>
 <rect x="148" y="230" width="140" height="12" rx="4" fill="#eceef1"/>
 <g clip-path="url(#bars)"><rect x="144" y="230" width="144.0" height="12" rx="4" fill="#2a78d6"><animate attributeName="width" values="4;144.0" dur="0.9s" begin="0.00s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect></g>
-<text x="340" y="240" font-size="12" text-anchor="end" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">9,879 h</text>
-<text x="470" y="240" font-size="11" text-anchor="end" fill="#898781">6,586 commits</text>
+<text x="340" y="240" font-size="12" text-anchor="end" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">10,275 h</text>
+<text x="470" y="240" font-size="11" text-anchor="end" fill="#898781">6,850 commits</text>
 <text x="28" y="270" font-size="12" fill="#52514e">VNE-MedTech</text>
 <rect x="148" y="260" width="140" height="12" rx="4" fill="#eceef1"/>
-<g clip-path="url(#bars)"><rect x="144" y="260" width="43.5" height="12" rx="4" fill="#2a78d6"><animate attributeName="width" values="4;43.5" dur="0.9s" begin="0.08s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect></g>
+<g clip-path="url(#bars)"><rect x="144" y="260" width="42.0" height="12" rx="4" fill="#2a78d6"><animate attributeName="width" values="4;42.0" dur="0.9s" begin="0.08s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect></g>
 <text x="340" y="270" font-size="12" text-anchor="end" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">2,788 h</text>
 <text x="470" y="270" font-size="11" text-anchor="end" fill="#898781">1,859 commits</text>
 <text x="28" y="300" font-size="12" fill="#52514e">Claw For Humanity</text>
 <rect x="148" y="290" width="140" height="12" rx="4" fill="#eceef1"/>
-<g clip-path="url(#bars)"><rect x="144" y="290" width="13.9" height="12" rx="4" fill="#2a78d6"><animate attributeName="width" values="4;13.9" dur="0.9s" begin="0.16s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect></g>
+<g clip-path="url(#bars)"><rect x="144" y="290" width="13.5" height="12" rx="4" fill="#2a78d6"><animate attributeName="width" values="4;13.5" dur="0.9s" begin="0.16s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect></g>
 <text x="340" y="300" font-size="12" text-anchor="end" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">700 h</text>
 <text x="470" y="300" font-size="11" text-anchor="end" fill="#898781">467 commits, dormant</text>
 <text x="28" y="330" font-size="12" fill="#52514e">Personal</text>
 <rect x="148" y="320" width="140" height="12" rx="4" fill="#eceef1"/>
-<g clip-path="url(#bars)"><rect x="144" y="320" width="11.5" height="12" rx="4" fill="#2a78d6"><animate attributeName="width" values="4;11.5" dur="0.9s" begin="0.24s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect></g>
+<g clip-path="url(#bars)"><rect x="144" y="320" width="11.2" height="12" rx="4" fill="#2a78d6"><animate attributeName="width" values="4;11.2" dur="0.9s" begin="0.24s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect></g>
 <text x="340" y="330" font-size="12" text-anchor="end" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">528 h</text>
 <text x="470" y="330" font-size="11" text-anchor="end" fill="#898781">352 commits</text>
 <text x="28" y="360" font-size="12" fill="#52514e">Garibaldi-Robotics</text>
 <rect x="148" y="350" width="140" height="12" rx="4" fill="#eceef1"/>
-<g clip-path="url(#bars)"><rect x="144" y="350" width="10.2" height="12" rx="4" fill="#2a78d6"><animate attributeName="width" values="4;10.2" dur="0.9s" begin="0.32s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect></g>
+<g clip-path="url(#bars)"><rect x="144" y="350" width="9.9" height="12" rx="4" fill="#2a78d6"><animate attributeName="width" values="4;9.9" dur="0.9s" begin="0.32s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect></g>
 <text x="340" y="360" font-size="12" text-anchor="end" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">436 h</text>
 <text x="470" y="360" font-size="11" text-anchor="end" fill="#898781">291 commits, dormant</text>
 <text x="28" y="390" font-size="12" fill="#52514e">Amusely Music</text>
@@ -54,37 +54,37 @@
 <clipPath id="stack"><rect x="512" y="232" width="340" height="22" rx="4"/></clipPath>
 <clipPath id="reveal"><rect x="512" y="232" width="340" height="22"><animate attributeName="width" values="0;340" dur="1.0s" begin="0.1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect></clipPath>
 <g clip-path="url(#stack)"><g clip-path="url(#reveal)">
-<rect x="512.0" y="232" width="158.1" height="22" fill="#2a78d6"/>
-<rect x="672.1" y="232" width="131.6" height="22" fill="#eb6834"/>
-<rect x="805.8" y="232" width="20.8" height="22" fill="#1baf7a"/>
-<rect x="828.5" y="232" width="8.9" height="22" fill="#eda100"/>
-<rect x="839.4" y="232" width="1.7" height="22" fill="#e87ba4"/>
-<rect x="843.2" y="232" width="6.8" height="22" fill="#898781"/>
+<rect x="512.0" y="232" width="156.1" height="22" fill="#2a78d6"/>
+<rect x="670.1" y="232" width="134.7" height="22" fill="#eb6834"/>
+<rect x="806.8" y="232" width="21.1" height="22" fill="#1baf7a"/>
+<rect x="829.9" y="232" width="8.5" height="22" fill="#eda100"/>
+<rect x="840.4" y="232" width="1.7" height="22" fill="#e87ba4"/>
+<rect x="844.2" y="232" width="5.8" height="22" fill="#898781"/>
 </g></g>
 <rect x="512" y="271" width="10" height="10" rx="2.5" fill="#2a78d6"/>
 <text x="530" y="280" font-size="11.5" fill="#52514e">Python</text>
-<text x="800" y="280" font-size="11.5" text-anchor="end" fill="#898781" style="font-variant-numeric:tabular-nums">4,280</text>
-<text x="852" y="280" font-size="11.5" text-anchor="end" fill="#52514e" font-weight="600" style="font-variant-numeric:tabular-nums">47.1%</text>
+<text x="800" y="280" font-size="11.5" text-anchor="end" fill="#898781" style="font-variant-numeric:tabular-nums">4,337</text>
+<text x="852" y="280" font-size="11.5" text-anchor="end" fill="#52514e" font-weight="600" style="font-variant-numeric:tabular-nums">46.5%</text>
 <rect x="512" y="293" width="10" height="10" rx="2.5" fill="#eb6834"/>
 <text x="530" y="302" font-size="11.5" fill="#52514e">JavaScript</text>
-<text x="800" y="302" font-size="11.5" text-anchor="end" fill="#898781" style="font-variant-numeric:tabular-nums">3,568</text>
-<text x="852" y="302" font-size="11.5" text-anchor="end" fill="#52514e" font-weight="600" style="font-variant-numeric:tabular-nums">39.3%</text>
+<text x="800" y="302" font-size="11.5" text-anchor="end" fill="#898781" style="font-variant-numeric:tabular-nums">3,757</text>
+<text x="852" y="302" font-size="11.5" text-anchor="end" fill="#52514e" font-weight="600" style="font-variant-numeric:tabular-nums">40.2%</text>
 <rect x="512" y="315" width="10" height="10" rx="2.5" fill="#1baf7a"/>
 <text x="530" y="324" font-size="11.5" fill="#52514e">TypeScript</text>
-<text x="800" y="324" font-size="11.5" text-anchor="end" fill="#898781" style="font-variant-numeric:tabular-nums">607</text>
-<text x="852" y="324" font-size="11.5" text-anchor="end" fill="#52514e" font-weight="600" style="font-variant-numeric:tabular-nums">6.7%</text>
+<text x="800" y="324" font-size="11.5" text-anchor="end" fill="#898781" style="font-variant-numeric:tabular-nums">633</text>
+<text x="852" y="324" font-size="11.5" text-anchor="end" fill="#52514e" font-weight="600" style="font-variant-numeric:tabular-nums">6.8%</text>
 <rect x="512" y="337" width="10" height="10" rx="2.5" fill="#eda100"/>
 <text x="530" y="346" font-size="11.5" fill="#52514e">Java</text>
 <text x="800" y="346" font-size="11.5" text-anchor="end" fill="#898781" style="font-variant-numeric:tabular-nums">291</text>
-<text x="852" y="346" font-size="11.5" text-anchor="end" fill="#52514e" font-weight="600" style="font-variant-numeric:tabular-nums">3.2%</text>
+<text x="852" y="346" font-size="11.5" text-anchor="end" fill="#52514e" font-weight="600" style="font-variant-numeric:tabular-nums">3.1%</text>
 <rect x="512" y="359" width="10" height="10" rx="2.5" fill="#e87ba4"/>
 <text x="530" y="368" font-size="11.5" fill="#52514e">CSS</text>
 <text x="800" y="368" font-size="11.5" text-anchor="end" fill="#898781" style="font-variant-numeric:tabular-nums">100</text>
 <text x="852" y="368" font-size="11.5" text-anchor="end" fill="#52514e" font-weight="600" style="font-variant-numeric:tabular-nums">1.1%</text>
 <rect x="512" y="381" width="10" height="10" rx="2.5" fill="#898781"/>
 <text x="530" y="390" font-size="11.5" fill="#52514e">Other</text>
-<text x="800" y="390" font-size="11.5" text-anchor="end" fill="#898781" style="font-variant-numeric:tabular-nums">232</text>
-<text x="852" y="390" font-size="11.5" text-anchor="end" fill="#52514e" font-weight="600" style="font-variant-numeric:tabular-nums">2.6%</text>
+<text x="800" y="390" font-size="11.5" text-anchor="end" fill="#898781" style="font-variant-numeric:tabular-nums">218</text>
+<text x="852" y="390" font-size="11.5" text-anchor="end" fill="#52514e" font-weight="600" style="font-variant-numeric:tabular-nums">2.3%</text>
 <line x1="28" y1="418" x2="852" y2="418" stroke="#e1e0d9"/>
 <text x="28" y="448" font-size="13" font-weight="600" fill="#52514e">Contribution rhythm</text>
 <text x="28" y="466" font-size="11" fill="#898781">contributions per month · Jan 2026 to Dec 2026 · private included</text>
@@ -123,8 +123,8 @@
 <rect x="398" y="488.0" width="28" height="80.0" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;80.0" dur="0.8s" begin="0.50s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
 <text x="412" y="483.0" font-size="9.5" text-anchor="middle" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">3,936</text>
 <text x="412" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Nov</text>
-<rect x="435" y="554.3" width="28" height="13.7" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;13.7" dur="0.8s" begin="0.55s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
-<text x="449" y="549.3" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">672</text>
+<rect x="435" y="548.8" width="28" height="19.2" rx="3" fill="#2a78d6"><animate attributeName="height" values="2;19.2" dur="0.8s" begin="0.55s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.9 0.3 1"/></rect>
+<text x="449" y="543.8" font-size="9.5" text-anchor="middle" font-weight="400" fill="#898781" style="font-variant-numeric:tabular-nums">943</text>
 <text x="449" y="582" font-size="9.5" text-anchor="middle" fill="#898781">Dec</text>
 <line x1="28" y1="568" x2="463" y2="568" stroke="#e1e0d9"/>
 <polygon points="682.0,505.8 699.3,518.4 692.7,538.7 671.3,538.7 664.7,518.4" fill="none" stroke="#e1e0d9" stroke-dasharray="2 3"/>
@@ -136,18 +136,18 @@
 <line x1="682" y1="524" x2="723.1" y2="580.6" stroke="#e1e0d9"/>
 <line x1="682" y1="524" x2="640.9" y2="580.6" stroke="#e1e0d9"/>
 <line x1="682" y1="524" x2="615.4" y2="502.4" stroke="#e1e0d9"/>
-<polygon points="682.0,454.3 726.1,509.7 708.3,560.2 660.7,553.3 662.0,517.5" fill="#2a78d6" fill-opacity="0.22" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="682.0,454.1 726.2,509.6 708.4,560.4 660.7,553.3 662.0,517.5" fill="#2a78d6" fill-opacity="0.22" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
 <text x="682" y="430" font-size="10.5" text-anchor="middle" fill="#898781">Commits</text>
-<text x="682" y="443" font-size="12" text-anchor="middle" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">9,584</text>
+<text x="682" y="443" font-size="12" text-anchor="middle" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">9,848</text>
 <text x="768" y="496" font-size="10.5" text-anchor="start" fill="#898781">Pull requests</text>
-<text x="768" y="509" font-size="12" text-anchor="start" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">447</text>
+<text x="768" y="509" font-size="12" text-anchor="start" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">454</text>
 <text x="735" y="607" font-size="10.5" text-anchor="start" fill="#898781">Merged</text>
-<text x="735" y="620" font-size="12" text-anchor="start" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">361</text>
+<text x="735" y="620" font-size="12" text-anchor="start" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">371</text>
 <text x="629" y="607" font-size="10.5" text-anchor="end" fill="#898781">Repos</text>
 <text x="629" y="620" font-size="12" text-anchor="end" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">116</text>
 <text x="596" y="496" font-size="10.5" text-anchor="end" fill="#898781">Issues</text>
 <text x="596" y="509" font-size="12" text-anchor="end" font-weight="600" fill="#0b0b0b" style="font-variant-numeric:tabular-nums">15</text>
 <line x1="28" y1="640" x2="852" y2="640" stroke="#e1e0d9"/>
-<text x="28" y="666" font-size="11.5" fill="#898781">8,175 contributions in the last year · 207 active days · peak 902 in a day</text>
+<text x="28" y="666" font-size="11.5" fill="#898781">8,446 contributions in the last year · 208 active days · peak 902 in a day</text>
 <text x="852" y="666" font-size="11.5" text-anchor="end" fill="#898781">private repos aggregated by account</text>
 </svg>
