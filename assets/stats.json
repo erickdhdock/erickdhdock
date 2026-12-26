@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "login": "erickdhdock",
   "name": "Eric Changbean Kang",
   "public_only": false,
   "totals": {
-    "commits_all_time": 10667,
-    "commits_last_year": 9528,
+    "commits_all_time": 10981,
+    "commits_last_year": 9824,
     "repos": 116,
     "repos_private": 93
   },
   "calendar": {
-    "total": 9274,
-    "active_days": 209,
+    "total": 9593,
+    "active_days": 208,
     "peak": 902
   },
   "months": [
     {
       "month": "2025-12",
-      "count": 32
+      "count": 0
     },
     {
       "month": "2026-01",
@@ -65,23 +65,23 @@
     },
     {
       "month": "2026-12",
-      "count": 1771
+      "count": 2090
     }
   ],
   "rhythm": {
-    "current_streak": 6,
+    "current_streak": 7,
     "current_streak_start": "2026-12-21",
     "longest_streak": 54,
     "longest_streak_start": "2026-06-29",
-    "active_days": 209,
-    "total_days": 371,
+    "active_days": 208,
+    "total_days": 365,
     "peak": 902,
     "peak_date": "2026-11-13",
-    "avg_per_active_day": 44,
+    "avg_per_active_day": 46,
     "weekdays": [
       {
         "day": "Sun",
-        "count": 612
+        "count": 613
       },
       {
         "day": "Mon",
@@ -101,20 +101,20 @@
       },
       {
         "day": "Fri",
-        "count": 2215
+        "count": 2302
       },
       {
         "day": "Sat",
-        "count": 800
+        "count": 999
       }
     ]
   },
   "activity": {
-    "prs": 463,
-    "merged": 379,
+    "prs": 468,
+    "merged": 385,
     "issues": 15,
     "reviews": 0,
-    "commits": 10667,
+    "commits": 10981,
     "repos": 116
   },
   "owners": [
@@ -123,10 +123,10 @@
       "name": "Ladiate",
       "repos": 46,
       "private": 44,
-      "all_time": 7669,
-      "window": 7328,
-      "hours": 11504,
-      "hours_last_year": 10992
+      "all_time": 7983,
+      "window": 7642,
+      "hours": 11974,
+      "hours_last_year": 11463
     },
     {
       "login": "VNE-MedTech",
@@ -174,31 +174,31 @@
       "repos": 1,
       "private": 1,
       "all_time": 29,
-      "window": 20,
+      "window": 2,
       "hours": 44,
-      "hours_last_year": 30
+      "hours_last_year": 3
     }
   ],
   "languages": [
     {
       "name": "Python",
-      "commits": 4800,
-      "pct": 47.3
+      "commits": 4882,
+      "pct": 46.6
     },
     {
       "name": "JavaScript",
-      "commits": 4107,
-      "pct": 40.4
+      "commits": 4339,
+      "pct": 41.4
     },
     {
       "name": "TypeScript",
       "commits": 639,
-      "pct": 6.3
+      "pct": 6.1
     },
     {
       "name": "Java",
       "commits": 291,
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "CSS",
